@@ -1,0 +1,5 @@
+/* Clip reveal overhang without changing the sticky story. */
+#main{overflow-x:clip}
+.scroll-line{padding-bottom:.12em;margin-bottom:-.12em}
+.scroll-word{transform-origin:left bottom}
+@media(prefers-reduced-motion:reduce){html.lenis{scroll-behavior:auto!important}}

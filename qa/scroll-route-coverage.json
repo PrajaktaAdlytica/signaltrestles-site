@@ -1,0 +1,788 @@
+[
+  {
+    "route": "/",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "home-hero paper",
+        "reveals": 8
+      },
+      {
+        "mode": "gsap",
+        "name": "principles-band",
+        "reveals": 3
+      },
+      {
+        "mode": "gsap",
+        "name": "section evidence-intro",
+        "reveals": 13
+      },
+      {
+        "mode": "gsap",
+        "name": "atlas-field section",
+        "reveals": 10
+      },
+      {
+        "mode": "investigation",
+        "name": "story-section dark",
+        "reveals": 0
+      },
+      {
+        "mode": "gsap",
+        "name": "section archive-chapter",
+        "reveals": 14
+      },
+      {
+        "mode": "gsap",
+        "name": "section approval-chapter",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section report-chapter",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "principle-statement dark",
+        "reveals": 16
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 13
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/platform",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-architecture",
+        "reveals": 8
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 23
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/platform/signals-desk",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-sources",
+        "reveals": 8
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 14
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 5
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/platform/signals-review",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-chart",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 16
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 5
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/platform/signals-proof",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-record",
+        "reveals": 8
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 15
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 5
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/platform/signals-signal",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-approval",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 17
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 5
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/platform/signals-report",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-report",
+        "reveals": 8
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 14
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 5
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/solutions",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-map",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 34
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/solutions/health-departments",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-map",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 12
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 17
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/solutions/hospital-liaisons",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-civic",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 12
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 17
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/solutions/research-partners",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-report",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 13
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 14
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/pilot",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-report",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 12
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 12
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/governance",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-layers",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 12
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 16
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/data-sources",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-sources",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 15
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/resources",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-layers",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 30
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/resources/methodology",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-report",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 28
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 15
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/resources/investigation-guide",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-record",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 35
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/resources/procurement-guide",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-layers",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 31
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/company",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "page-hero paper visual-layers",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "principle-statement dark",
+        "reveals": 7
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper",
+        "reveals": 10
+      },
+      {
+        "mode": "gsap",
+        "name": "closing paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/contact",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "inquiry-section paper",
+        "reveals": 12
+      }
+    ]
+  },
+  {
+    "route": "/request-pilot",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "inquiry-section paper",
+        "reveals": 15
+      }
+    ]
+  },
+  {
+    "route": "/sign-in",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "auth-grid",
+        "reveals": 2
+      }
+    ]
+  },
+  {
+    "route": "/access-help",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "auth-grid",
+        "reveals": 2
+      }
+    ]
+  },
+  {
+    "route": "/privacy",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "legal-hero paper",
+        "reveals": 6
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 22
+      }
+    ]
+  },
+  {
+    "route": "/terms",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "legal-hero paper",
+        "reveals": 6
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 23
+      }
+    ]
+  },
+  {
+    "route": "/accessibility",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "legal-hero paper",
+        "reveals": 6
+      },
+      {
+        "mode": "gsap",
+        "name": "section white",
+        "reveals": 14
+      }
+    ]
+  },
+  {
+    "route": "/brand",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "brand-hero paper",
+        "reveals": 9
+      },
+      {
+        "mode": "gsap",
+        "name": "section white brand-section",
+        "reveals": 17
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper brand-section",
+        "reveals": 18
+      },
+      {
+        "mode": "gsap",
+        "name": "section white brand-section",
+        "reveals": 11
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper brand-section",
+        "reveals": 16
+      },
+      {
+        "mode": "gsap",
+        "name": "section white brand-section",
+        "reveals": 8
+      },
+      {
+        "mode": "gsap",
+        "name": "section paper brand-section",
+        "reveals": 26
+      },
+      {
+        "mode": "gsap",
+        "name": "section white brand-section",
+        "reveals": 19
+      },
+      {
+        "mode": "gsap",
+        "name": "section sage brand-section",
+        "reveals": 13
+      },
+      {
+        "mode": "gsap",
+        "name": "section white brand-section",
+        "reveals": 7
+      }
+    ]
+  },
+  {
+    "route": "/not-found",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "not-found paper",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/demo",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "demo-workspace",
+        "reveals": 8
+      }
+    ]
+  },
+  {
+    "route": "/demo/investigations/ST-007",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "demo-workspace",
+        "reveals": 7
+      }
+    ]
+  },
+  {
+    "route": "/demo/report",
+    "oldMotion": 0,
+    "sections": [
+      {
+        "mode": "gsap",
+        "name": "demo-workspace",
+        "reveals": 8
+      }
+    ]
+  }
+]

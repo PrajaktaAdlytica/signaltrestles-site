@@ -1,0 +1,22 @@
+:root {
+  --paper: #f5f3eb;
+  --white: #fffefa;
+  --ink: #183e36;
+  --ink-deep: #122f2b;
+  --body: #354d43;
+  --muted: #5e7065;
+  --sage: #e6ebe0;
+  --sage-mid: #b8c8af;
+  --clay: #ab6e57;
+  --clay-light: #f3e8df;
+  --line: #d4d9cc;
+  --serif: 'Newsreader Variable',Georgia,serif;
+  --sans: 'Manrope Variable',Arial,sans-serif;
+  --shadow-sm: 0 4px 18px #183e3608;
+  --shadow: 0 16px 40px #183e3610;
+  --shadow-hover: 0 20px 48px #183e3619;
+  --radius: 5px;
+  --content: 1280px;
+  --gutter: clamp(24px,4.6vw,80px);
+  --section: 112px;
+}

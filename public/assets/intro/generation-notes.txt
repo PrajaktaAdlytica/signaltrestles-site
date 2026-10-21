@@ -1,0 +1,7 @@
+THE WIDER VIEW — cinematic intro assets
+Built-in image_gen, 21 October 2026.
+Three fictional 1672 × 941 landscapes. Generated artwork, not footage of a real community.
+01 Estuary: cinematic first-light coastal community with timber trestle bridge, clapboard homes, salt grasses, pine-green water, ivory mist. Quiet left area for typography. Photographic style; no UI or text.
+02 Wider view: same setting from high oblique aerial perspective, river catchment, village and civic buildings. Source 01 used as visual reference; no data markers or geographic claims.
+03 Relief: material transformation of 02 into warm ivory and sage embossed cartographic landscape. Preserve camera, coastline and bridge position for a matching dissolve. No text, data, labels or UI.
+Motion: programmed 2.5D camera movement, editorial typography, controlled transition from photograph-like artwork to paper relief. No claim of authentic filmed water, physical aerial camera motion or live observations.
